@@ -4,7 +4,7 @@ This repository contains five runnable Jupyter notebooks for an end-to-end analy
 
 > The source data is healthcare appointment data, not CNH manufacturing, warranty, service, or telematics data. The project demonstrates transferable analytical methods.
 
-## Notebooks (run in this order)
+## Notebooks
 
 1. `01_eda.ipynb` — data profiling, quality checks, cleaning policy, feature engineering, descriptive analysis; exports `data/processed/appointments_clean.csv`.
 2. `02_hypothesis_testing.ipynb` — chi-square, Mann–Whitney, two-proportion test, adjusted logistic regression and multiple-testing correction.
