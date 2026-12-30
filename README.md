@@ -1,4 +1,4 @@
-# CNH-Relevant Operational Analytics Portfolio Project
+# Clinic Operations Performance and Predictive Analysis
 
 This repository contains five runnable Jupyter notebooks for an end-to-end analysis of the Kaggle Medical Appointment No-Shows dataset.
 
